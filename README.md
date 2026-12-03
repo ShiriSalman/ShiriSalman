@@ -47,7 +47,16 @@ design, REST API integration and bug fixing.
 
 ## Connect with me
 
-[LinkedIn](www.linkedin.com/in/shireen-alsalman)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/shireen-alsalman)
+
+## 🛠️ Technical Skills
+
+![My Skills](https://skillicons.dev/icons?i=python,java,js,ts,react,nextjs,vue,html,css,flask,git,github,vscode&perline=7)
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Testing](https://img.shields.io/badge/Software_Testing-009688?style=flat-square)
+![AI](https://img.shields.io/badge/AI--Assisted_Coding-7952B3?style=flat-square)
+![Gemini](https://img.shields.io/badge/Gemini_API-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
 
 <!--
 **ShiriSalman/ShiriSalman** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
